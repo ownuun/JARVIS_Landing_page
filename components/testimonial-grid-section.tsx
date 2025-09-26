@@ -3,57 +3,57 @@ import Image from "next/image"
 const testimonials = [
   {
     quote:
-      "The real-time code suggestions from Pointer feel like having a senior engineer reviewing every line of code as you write. The accuracy of its recommendations has improved our overall code quality, reduced review time.",
-    name: "Annette Black",
-    company: "Sony",
+      "JARVIS의 Placeholder 시스템 덕분에 학습 비용을 크게 절약할 수 있었어요. 필요한 부분만 골라서 질문하니까 효율적이에요.",
+    name: "박민수",
+    company: "스타트업 개발자",
     avatar: "/images/avatars/annette-black.png",
     type: "large-teal",
   },
   {
     quote:
-      "Integrating Pointer into our stack was smooth, and the MCP server connections saved us days of configuration work",
-    name: "Dianne Russell",
-    company: "McDonald's",
+      "Ctrl 키 두 번으로 언제든 질문할 수 있어서 학습 흐름이 끊기지 않아요. 정말 편리합니다.",
+    name: "이서연",
+    company: "대학생",
     avatar: "/images/avatars/dianne-russell.png",
     type: "small-dark",
   },
   {
     quote:
-      "Pointer’s multi-agent coding feature has been a game changer. We’re fixing complex bugs in hours instead of spending entire sprints on them.",
-    name: "Cameron Williamson",
-    company: "IBM",
+      "Multi-drag로 여러 개념을 한 번에 선택해서 트리를 확장하는 기능이 정말 혁신적이에요.",
+    name: "정현우",
+    company: "연구원",
     avatar: "/images/avatars/cameron-williamson.png",
     type: "small-dark",
   },
   {
     quote:
-      "We no longer juggle multiple tools. Pointer brought all our integrations together in one place, which simplified our entire workflow.",
-    name: "Robert Fox",
-    company: "MasterCard",
+      "라이브러리 앱에서 모든 지식 트리를 한눈에 볼 수 있어서 복습할 때 정말 유용해요.",
+    name: "최지영",
+    company: "교육자",
     avatar: "/images/avatars/robert-fox.png",
     type: "small-dark",
   },
   {
     quote:
-      "We started with the free plan just to test it out, but within a week we upgraded to Pro. Now, we can’t imagine coding without it",
-    name: "Darlene Robertson",
-    company: "Ferrari",
+      "무료 플랜으로 시작했는데 일주일 만에 Pro로 업그레이드했어요. 이제 JARVIS 없이는 학습할 수 없을 것 같아요.",
+    name: "강태호",
+    company: "프리랜서",
     avatar: "/images/avatars/darlene-robertson.png",
     type: "small-dark",
   },
   {
     quote:
-      "Collaborative coding feels effortless now. With Pointer’s real-time previews, pair programming has become faster and more productive.",
-    name: "Cody Fisher",
-    company: "Apple",
+      "컨텍스트 체인 덕분에 이전 질문과 답변을 기억하고 있어서 일관된 학습이 가능해요.",
+    name: "윤소영",
+    company: "대학원생",
     avatar: "/images/avatars/cody-fisher.png",
     type: "small-dark",
   },
   {
     quote:
-      "Deploying on Vercel with Pointer was not just simple, it felt seamless. We went from coding to seeing our changes live in minutes without worrying about build pipelines or configuration issues.",
-    name: "Albert Flores",
-    company: "Louis Vuitton",
+      "플로팅 에이전트가 정말 직관적이에요. 어떤 화면에서든 바로 질문할 수 있어서 학습이 훨씬 자연스러워졌어요.",
+    name: "김동현",
+    company: "기업 교육팀",
     avatar: "/images/avatars/albert-flores.png",
     type: "large-light",
   },
@@ -133,11 +133,11 @@ export function TestimonialGridSection() {
       <div className="self-stretch py-6 md:py-8 lg:py-14 flex flex-col justify-center items-center gap-2">
         <div className="flex flex-col justify-start items-center gap-4">
           <h2 className="text-center text-foreground text-3xl md:text-4xl lg:text-[40px] font-semibold leading-tight md:leading-tight lg:leading-[40px]">
-            Coding made effortless
+            학습이 이렇게 쉬웠나요
           </h2>
           <p className="self-stretch text-center text-muted-foreground text-sm md:text-sm lg:text-base font-medium leading-[18.20px] md:leading-relaxed lg:leading-relaxed">
-            {"Hear how developers ship products faster, collaborate seamlessly,"} <br />{" "}
-            {"and build with confidence using Pointer's powerful AI tools"}
+            {"JARVIS의 지능형 학습 트리를 통해 지식을 체계화하고,"} <br />{" "}
+            {"효율적인 학습을 경험하는 사용자들의 이야기를 들어보세요"}
           </p>
         </div>
       </div>

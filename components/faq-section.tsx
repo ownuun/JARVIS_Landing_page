@@ -6,34 +6,34 @@ import { ChevronDown } from "lucide-react"
 
 const faqData = [
   {
-    question: "What is Pointer and who is it for?",
+    question: "JARVIS는 무엇이고 누구를 위한 도구인가요?",
     answer:
-      "Pointer is an AI-powered development platform designed for developers, teams, and organizations who want toaccelerate their coding workflow. It's perfect for both individual developers looking to enhance their productivity and teams seeking seamless collaboration tools.",
+      "JARVIS는 지능형 학습 트리 도구로, 학습자들이 지식을 체계화하고 효율적으로 탐색할 수 있도록 도와줍니다. 개인 학습자부터 교육 기관, 기업의 지식 관리팀까지 모든 분야에서 활용할 수 있습니다.",
   },
   {
-    question: "How does Pointer's AI code review work?",
+    question: "플로팅 에이전트는 어떻게 작동하나요?",
     answer:
-      "Our AI analyzes your code in real-time, providing intelligent suggestions for improvements, catching potential bugs, and ensuring best practices. It learns from your coding patterns and adapts to your team's standards, making code reviews faster and more consistent.",
+      "Ctrl 키를 두 번 연속으로 누르면 화면 위에 플로팅 에이전트가 나타납니다. 질문을 입력하거나 화면의 텍스트를 드래그하여 앵커 호출을 사용할 수 있으며, 답변 후에는 지식 트리가 시각화됩니다.",
   },
   {
-    question: "Can I integrate Pointer with my existing tools?",
+    question: "Placeholder 시스템이란 무엇인가요?",
     answer:
-      "Yes! Pointer offers one-click integrations with popular development tools including GitHub, GitLab, VS Code, Slack, and many more. Our MCP connectivity allows you to easily manage and configure server access across your entire development stack.",
+      "Placeholder는 아직 답변이 생성되지 않은 예비 노드입니다. 답변에서 여러 개념을 Multi-drag로 선택하면 AI 호출 없이 노드 구조부터 빠르게 잡을 수 있어 비용을 절약하고 학습 속도를 높입니다.",
   },
   {
-    question: "What's included in the free plan?",
+    question: "무료 플랜에는 무엇이 포함되어 있나요?",
     answer:
-      "The free plan includes real-time code suggestions, basic integrations, single MCP server connection, up to 2 AI coding agents, and Vercel deployments with Pointer branding. It's perfect for individual developers getting started.",
+      "무료 플랜에는 일일 10개 질문 제한, 단일 지식 트리, 기본 시각화 기능, 라이브러리 앱 기본 저장, 커뮤니티 지원이 포함됩니다. 개인 학습자들이 JARVIS를 체험하기에 적합합니다.",
   },
   {
-    question: "How do parallel coding agents work?",
+    question: "지식 트리는 어떻게 확장되나요?",
     answer:
-      "Our parallel coding agents can work on different parts of your codebase simultaneously, solving complex problems faster than traditional single-threaded approaches. You can launch multiple agents to handle different tasks like bug fixes, feature development, and code optimization concurrently.",
+      "답변에서 관심 있는 부분을 Cmd/Ctrl 키를 이용해 여러 텍스트를 선택하고 Enter를 누르면, 현재 노드 아래에 선택한 개수만큼의 자식 노드가 Placeholder 상태로 생성됩니다. 이를 클릭하여 질문을 입력하면 트리가 확장됩니다.",
   },
   {
-    question: "Is my code secure with Pointer?",
+    question: "내 데이터는 안전한가요?",
     answer:
-      "Absolutely. We use enterprise-grade security measures including end-to-end encryption, secure data transmission, and compliance with industry standards. Your code never leaves your secure environment without your explicit permission, and we offer on-premises deployment options for enterprise customers.",
+      "네, 안전합니다. JARVIS는 엔터프라이즈급 보안 조치를 사용하며, 모든 데이터는 암호화되어 전송됩니다. 사용자의 지식 트리는 개인 계정에 안전하게 저장되며, 명시적 동의 없이는 외부로 공유되지 않습니다.",
   },
 ]
 
@@ -96,10 +96,10 @@ export function FAQSection() {
       <div className="self-stretch pt-8 pb-8 md:pt-14 md:pb-14 flex flex-col justify-center items-center gap-2 relative z-10">
         <div className="flex flex-col justify-start items-center gap-4">
           <h2 className="w-full max-w-[435px] text-center text-foreground text-4xl font-semibold leading-10 break-words">
-            Frequently Asked Questions
+            자주 묻는 질문
           </h2>
           <p className="self-stretch text-center text-muted-foreground text-sm font-medium leading-[18.20px] break-words">
-            Everything you need to know about Pointer and how it can transform your development workflow
+            JARVIS에 대해 알아야 할 모든 것과 학습 워크플로우를 혁신하는 방법
           </p>
         </div>
       </div>

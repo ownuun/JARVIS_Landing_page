@@ -5,9 +5,9 @@ import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
-  generator: 'v0.app',
+  title: 'JARVIS - 지능형 학습 트리 도구',
+  description: 'Alt + 1로 시작하는 비간섭적 학습 경험. 지식의 폭과 깊이를 동시에 탐색하는 지능형 학습 트리 도구',
+  generator: 'JARVIS',
 }
 
 export default function RootLayout({
